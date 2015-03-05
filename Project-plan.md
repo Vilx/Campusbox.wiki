@@ -11,7 +11,7 @@
 
 ### Meeskond
 
-* Rodion - Senior front-end developer, junior back-end developer, Team Leader
+* Rodion - Senior front-end developer, junior back-end developer, team leader
 * Keity - Designer, senior database architect, documentation guru.
 * Villu - Junior front-end developer, senior back-end developer, code wizard.
 
