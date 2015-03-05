@@ -4,16 +4,18 @@
 * CSS
 * JavaScript
 * PHP
-* MariaDB
+* MySQL
 * CodeIgniter
 * Bootstrap
 * jQuery
 
 ### Team
 
-* Rodion - 
-* Keity - 
-* Villu - 
+* Rodion - Senior front-end developer, junior back-end developer, Team Leader
+* Keity - Designer, senior database architect, documentation guru.
+* Villu - Junior front-end developer, senior back-end developer, code wizard.
+
+Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäeviti. 
 
 ### Ajakava
 Etapp 1 (2 punkti)
