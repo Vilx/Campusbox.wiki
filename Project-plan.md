@@ -1,4 +1,4 @@
-1. ### Tehnoloogiad
+### Tehnoloogiad
 
 * HTML
 * CSS
