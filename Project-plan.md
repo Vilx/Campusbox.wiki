@@ -1,4 +1,4 @@
-1. ### Technologies
+1. ### Tehnoloogiad
 
 * HTML
 * CSS
@@ -9,7 +9,7 @@
 * Bootstrap
 * jQuery
 
-### Team
+### Meeskond
 
 * Rodion - Senior front-end developer, junior back-end developer, Team Leader
 * Keity - Designer, senior database architect, documentation guru.
