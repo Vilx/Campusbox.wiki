@@ -5,7 +5,6 @@
 * JavaScript
 * PHP
 * MariaDB
-
 * CodeIgniter
 * Bootstrap
 * jQuery
