@@ -8,3 +8,9 @@
 * CodeIgniter
 * Bootstrap
 * jQuery
+
+### Team
+
+* Rodion
+* Keity
+* Villu
