@@ -1,1 +1,11 @@
-Under development.
+### Technologies
+
+* HTML
+* CSS
+* JavaScript
+* PHP
+* MariaDB
+
+* CodeIgniter
+* Bootstrap
+* jQuery
