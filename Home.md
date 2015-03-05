@@ -1,2 +1,2 @@
-### * [Prototype](https://github.com/Vilx/Campusbox/wiki/Prototype)
-### * [Test Environment](http://campusbox.cs.ut.ee) 
+### 1. [Prototype](https://github.com/Vilx/Campusbox/wiki/Prototype)
+### 2. [Test Environment](http://campusbox.cs.ut.ee) 
