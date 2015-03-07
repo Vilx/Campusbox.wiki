@@ -11,26 +11,26 @@
 
 ## Meeskond
 
-* Rodion - Senior front-end developer, junior back-end developer, team leader
-* Keity - Designer, senior database architect, documentation guru.
-* Villu - Junior front-end developer, senior back-end developer, code wizard.
+* **Rodion** - HTML/CSS/JavaScript/PHP
+* **Keity** - HTML/CSS/Documentation/Database
+* **Villu** - HTML/CSS/JavaScript/PHP
 
 Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäeviti. 
 
 ## Ajakava
 
-### Etapp 1 (2 punkti)
+### Etapp 1: 2 punkti
 * 5.4 Rakenduse koodirepositooriumi üles seadmine (1 punkt)
 * 5.5 Prototüüp (1 punkt)
 
-### Etapp 2 (5 punkti)
+### Etapp 2: 5 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
 * 5.3 Rakenduse ülesseadmine testkeskkonda(1 punkt)
 * 5.6 Projektiplaan (1 punkt)
 
-### Etapp 3 (8.8 punkti)
+### Etapp 3: 8.8 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
@@ -40,7 +40,7 @@ Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäe
 * 1.4 Javascript-ga lehel muudatuste tegemine (1.2 punkti)
 * 5.7 Funktsionaalsusest realiseeritud järgmine 20% (1 punkt)
 
-### Etapp 4 (8 punkti)
+### Etapp 4: 8 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
@@ -50,7 +50,7 @@ Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäe
 * 5.7 Funktsionaalsusest realiseeritud järgmine 20% (1 punkt)
 * 2.2 AJAX kasutamine (1 punkt)
 
-### Etapp 5 (7.2 punkti)
+### Etapp 5: 7.2 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
@@ -60,7 +60,7 @@ Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäe
 * 3.1 AJAX viited (0.8 punkti)
 * 5.7 Funktsionaalsusest realiseeritud järgmine 20% (1 punkt)
 
-### Etapp 6 (6 punkti)
+### Etapp 6: 6 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
@@ -68,7 +68,7 @@ Lisaks teisipäevasele praktikumile, saame kokku teisipäeviti ja/või kolmapäe
 * 5.2 Jõudlustestid (1 punkt)
 * 5.7 Funktsionaalsusest realiseeritud järgmine 20% (1 punkt)
 
-### Etapp 7 (13 punkti)
+### Etapp 7: 13 punkti
 * (X)HTML kehtivus (1 punkt)
 * CSS kehtivus (1 punkt)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1 punkt)
