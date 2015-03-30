@@ -1,5 +1,5 @@
 ### 1. [Prototype](https://github.com/Vilx/Campusbox/wiki/Prototype)
 ### 2. [Test Environment](http://campusbox.cs.ut.ee)
-### 2. [Project Plan](https://github.com/Vilx/Campusbox/wiki/Project-plan)
-### 3. [Etapp 3](https://github.com/Vilx/Campusbox/wiki/Etapp-3)
+### 2. [Project Plan](https://github.com/Vilx/Campusbox/wiki/Project-plan), [TAG](https://github.com/Vilx/Campusbox/tree/v0.2.0)
+### 3. [Etapp 3](https://github.com/Vilx/Campusbox/wiki/Etapp-3), [TAG](https://github.com/Vilx/Campusbox/tree/v0.3.0-alpha)
 ### 4. [Etapp 4](https://github.com/Vilx/Campusbox/wiki/Etapp-4)
