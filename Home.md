@@ -1,7 +1,5 @@
-* [Prototype](https://github.com/Vilx/Campusbox/wiki/Prototype)
-* [Test Environment](http://campusbox.cs.ut.ee)
-* [Project Plan](https://github.com/Vilx/Campusbox/wiki/Project-plan)
-
-## Valmis
-* [Etapp 3](https://github.com/Vilx/Campusbox/wiki/Etapp-3)
-* [Etapp 4](https://github.com/Vilx/Campusbox/wiki/Etapp-4)
+### 1. [Prototype](https://github.com/Vilx/Campusbox/wiki/Prototype)
+### 2. [Test Environment](http://campusbox.cs.ut.ee)
+### 2. [Project Plan](https://github.com/Vilx/Campusbox/wiki/Project-plan)
+### 3. [Etapp 3](https://github.com/Vilx/Campusbox/wiki/Etapp-3)
+### 4. [Etapp 4](https://github.com/Vilx/Campusbox/wiki/Etapp-4)
