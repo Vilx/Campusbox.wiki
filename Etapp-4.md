@@ -14,9 +14,9 @@ Item_model.php, meetod count_user_items($userid):
 
 Rakenduse osad, kus see funktsionaalsus on realiseeritud: kasutaja profiilid ja uue asja lisamine.
 
-Skeem: (ei ole siise logitud) -> mingi kasutaja profiil -> log in -> soovitud kasutaja profiil.
+Skeem: ei ole siise logitud > mingi kasutaja profiil > log in > soovitud kasutaja profiil.
 
-Või: (ei ole siise logitud) -> uue asja lisamine -> log in -> uue asja lisamine.
+Skeem: ei ole siise logitud > uue asja lisamine > log in > uue asja lisamine.
 
 ### Lisaks sellele:
 
