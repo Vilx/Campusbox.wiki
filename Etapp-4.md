@@ -12,11 +12,17 @@ Item_model.php, meetod count_user_items($userid):
 
 ### 3.2. Meldimise (log in) järel näidatakse lehte, millele kasutaja soovis minna
 
-Kuhu võib nii minna: teise kasutaja profiilid ja uue asja lisamine.
+Rakenduse osad, kus see funktsionaalsus on realiseeritud: kasutaja profiilid ja uue asja lisamine.
+
+Skeem: (ei ole siise logitud) -> mingi kasutaja profiil -> log in -> soovitud kasutaja profiil.
+
+Või: (ei ole siise logitud) -> uue asja lisamine -> log in -> uue asja lisamine.
 
 ### Lisaks sellele:
 
-* Uus raamistik CodeIgniter 3
+* Üleminek täiesti uuele raamistikule CodeIgniter 3 (on väljas alates 30.03.2015)
 * Uus Bootstrap kujundus
 * Otsing!
-
+* Andmebaas on turvalisem, sest parooli salvestamiseks kasutatakse PHP funktsiooni password_hash()
+* Kastutaja registreerimise ja asja lisamise kuupäeva salvestatakse andmebaasi (seda infot praegu ei kasuta)
+* Lisatud .htaccess fail, mis võimaldab kasutada addressi campusbox.cs.ut.ee/index.php/controller/method asemel addressi campusbox.cs.ut.ee/controller/method
