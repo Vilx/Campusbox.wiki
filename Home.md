@@ -5,3 +5,4 @@
 * [Etapp 3](https://github.com/Vilx/Campusbox/wiki/Etapp-3)
 * [Etapp 3 tag](https://github.com/Vilx/Campusbox/tree/v0.3.0-alpha)
 * [Etapp 4](https://github.com/Vilx/Campusbox/wiki/Etapp-4)
+* [Etapp 3 tag](https://github.com/Vilx/Campusbox/releases/tag/v0.4.0-alpha)
