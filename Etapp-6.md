@@ -7,3 +7,6 @@ Online stress testid - http://loadimpact.com/.
 
 5 minuti jooksul tõsteti virtuaalkasutajate arvu kuni 50-ni. Kõik testid läksid läbi. 
 
+![](https://github.com/Vilx/Campusbox/blob/master/Tests/tabel.PNG?raw=true)
+
+
