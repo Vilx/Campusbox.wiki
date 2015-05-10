@@ -1,0 +1,2 @@
+* Automaattestid
+* Jõudlustestid
