@@ -3,19 +3,17 @@
 ### 1.5 Andmete surumine
 Kui kasutaja lisab item-i, siis kõigil kasutajatel, kellel leht lahti, muutub lehe footer'is olev number vastavalt lisatud item-ite arvule. Leht kontrollib iga sekundi tagant ega andmebaasis pole toimunud muudatusi.
 
-campusbox.js
-
- $(document).ready(function(){
-     setInterval(ajaxcall, 1000);
-     setInterval(datapush, 1000);
- });
- function ajaxcall()...
-
- function datapush() {
-    $.getJSON("item/json", function (data) {
-        $('#items').html(data);
-    });
- }
+campusbox.js 
+     $(document).ready(function(){
+        setInterval(ajaxcall, 1000);
+        setInterval(datapush, 1000);
+     });
+     function ajaxcall()...
+     function datapush() {
+        $.getJSON("item/json", function (data) {
+           $('#items').html(data);
+     });
+     }
 
 ### 5.1 Automaattestid
 ### 5.2 Jõudlustestid
