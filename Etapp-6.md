@@ -5,7 +5,7 @@
 ### 5.2 Jõudlustestid
 Jõudlustestideks kasutasime online stress teste, täpsemalt - http://loadimpact.com/.
 
-5 minuti jooksul tõsteti virtuaalkasutajate arvu kuni 50-ni. Kõik testid läksid läbi. 
+5 minuti jooksul tõsteti virtuaalkasutajate arvu kuni 50-ni (keskmiselt iga kuue sekundi tagant lisati järgmine virutaalkasutaja). Kõik testid läksid läbi. 
 Load time oli virtuaalkasutajate arvu tõustes üsna stabiilne. 
 
 ![](https://github.com/Vilx/Campusbox/blob/master/Tests/tabel.PNG?raw=true)
