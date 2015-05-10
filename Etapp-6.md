@@ -9,4 +9,8 @@ Online stress testid - http://loadimpact.com/.
 
 ![](https://github.com/Vilx/Campusbox/blob/master/Tests/tabel.PNG?raw=true)
 
+![](https://github.com/Vilx/Campusbox/blob/master/Tests/pages.PNG?raw=true)
+
+![](https://github.com/Vilx/Campusbox/blob/master/Tests/urls.PNG?raw=true)
+
 
